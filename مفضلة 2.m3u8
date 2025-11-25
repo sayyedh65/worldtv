@@ -2709,3 +2709,7 @@ http://media.rtvutrecht.nl/live/rtvutrecht/ustad/index.m3u8
 https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
 #EXTINF:-1,يونيون باراغواي
 https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
+#EXTINF:-1,اليونان ert news
+https://ertflix.ascdn.broadpeak.io/ertlive/ertnews/default/index.mpd
+#EXTINF:-1,ايقيلو الصين
+https://tfr418y4nhctigwzdnp3ifa3dyptpqp48r3mbpisg17ufgcadrmujqfwsa7e.100ycdn.com/streamlive302.iqilu.com/21/caf9b8bb36e74a8e83b3fe9a0e6450ef/playlist.m3u8?n=91df78a4575e9a7b227807e8469c84a8&m=1764019152&wsSession=18b21c5efc9f1743df646063-176401915306857&wsIPSercert=5a8d1c0c6d9284c2d9658ba396aedb67&wsiphost=local&wsBindIP=1
